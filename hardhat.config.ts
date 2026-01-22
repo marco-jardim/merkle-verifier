@@ -40,7 +40,7 @@ const alchemyApiKey = process.env.ALCHEMY_API_KEY ?? "NO_ALCHEMY_API_KEY";
 
 
 function getChainConfig(network: keyof typeof chainIds): NetworkUserConfig {
-  const url = `https://eth-${network}.alchemyapi.io/v2/${alchemyApiKey}`;
+  const url = `https://eth-${network}.g.alchemy.com/v2/${alchemyApiKey}`;
   return {
       accounts: [deployerPK, tokenOwnerPK],
       chainId: chainIds[network],
